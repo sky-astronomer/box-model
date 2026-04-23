@@ -1,0 +1,48 @@
+body{
+    background-color: aquamarine;
+    background-size: 200px,100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding:30px;
+    min-height : 100vh; 
+}
+div{
+    width:200px ;
+    height: 200px;
+    padding: 20px;
+    border: 5px solid black;
+    margin: 10px;
+    box-sizing: content-box;
+    box-shadow: 5px 8px 16px beige;
+    position: relative;
+    transition: transform 0.2s ease-in ;
+}
+div:hover{
+    transform: scale(1.05) rotate(36deg);
+}
+.B{
+    background-color: blanchedalmond;
+}
+.C{
+    background-color: cyan;
+}
+.D{
+    background-color: cornflowerblue;
+}
+.E{
+    background-color: dimgray;
+}
+.F{
+    background-color: khaki;
+}
+div::before{
+    content: '';
+    width: 12px;
+    height: 12px;
+    background-color: rgb(252, 157, 15);
+    position: absolute;
+    top: -10px;
+    border-radius: 50%;
+    right:50%;
+    box-shadow:2px 5px 7px red;
+}
